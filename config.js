@@ -18,7 +18,7 @@ var config = {
     title: 'Radiografía del turismo en La Palma',
     subtitle: ' Un paseo por los datos que conforman una visión actual del turismo en la isla bonita',
     byline: 'Raquel Pérez',
-    footer: 'Fuente de los datos:datos.gob.es <br>  Creado con <a href="https://github.com/mapbox/storytelling" target="_blank">Mapbox Storytelling</a> template.',
+    footer: 'Fuente de los datos:datos.gob.es <br> Imágenes con licencias Creative Commons y gráficos de elaboración propia con Flourish. Creado con <a href="https://github.com/mapbox/storytelling" target="_blank">Mapbox Storytelling</a> template.',
     chapters: [
         {
             id: 'slug-style-id',
